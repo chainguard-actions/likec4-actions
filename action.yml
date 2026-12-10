@@ -38,7 +38,7 @@ inputs:
 
 runs:
   using: docker
-  image: docker://ghcr.io/likec4/actions@sha256:e4fbddc7732119810cdc38e376e786735ed8edc358979b31a15534c657b6d115 # v1.89.0
+  image: docker://ghcr.io/likec4/actions:v1.89.0@sha256:e4fbddc7732119810cdc38e376e786735ed8edc358979b31a15534c657b6d115
 
 branding:
   icon: image
